@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/firstBtn"
+        android:onClick="ClickFirst"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="Стандратный SnackBar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="50dp"
+
+         />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/secondBtn"
+        android:onClick="ClickSecond"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="SnackBar с кнопкой"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="110dp"
+
+        />
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/thirdBtn"
+        android:onClick="ClickThird"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:text="Нестандратный SnackBar"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginLeft="100dp"
+        android:layout_marginTop="170dp"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
